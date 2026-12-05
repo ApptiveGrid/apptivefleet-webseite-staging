@@ -11,7 +11,12 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://apptivegrid.github.io/apptivefleet-webseite-staging/fuhrerscheinkontrolle/</loc>
+    <loc>https://apptivegrid.github.io/apptivefleet-webseite-staging/digitale-fahrzeugkontrolle/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://apptivegrid.github.io/apptivefleet-webseite-staging/uvv-pruefung-dokumentation/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -21,7 +26,12 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://apptivegrid.github.io/apptivefleet-webseite-staging/digitale-fahrzeugkontrolle/</loc>
+    <loc>https://apptivegrid.github.io/apptivefleet-webseite-staging/fuhrerscheinkontrolle/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://apptivegrid.github.io/apptivefleet-webseite-staging/digitale-fahrzeuguebergabe/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
