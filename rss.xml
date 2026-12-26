@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>ApptiveFleet Blog</title>
+    <link>https://apptivegrid.github.io/apptivefleet-webseite-staging/blog/</link>
+    <description>Aktuelle Artikel rund um Fuhrparkmanagement, Führerscheinkontrolle, Fahrerunterweisung, Fahrtenbuch und die Digitalisierung von Flotten.</description>
+    <language>de-de</language>
+    <atom:link href="https://apptivegrid.github.io/apptivefleet-webseite-staging/rss.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Alkohol, Cannabis und Medikamente am Steuer: Was Arbeitgeber regeln müssen</title>
+    <link>https://apptivegrid.github.io/apptivefleet-webseite-staging/post/alkohol-cannabis-medikamente-dienstwagen-arbeitgeber/</link>
+    <guid isPermaLink="true">https://apptivegrid.github.io/apptivefleet-webseite-staging/post/alkohol-cannabis-medikamente-dienstwagen-arbeitgeber/</guid>
+    <description>Promillegrenze, THC-Grenzwert, Medikamente: Welche Regeln für Dienstfahrten gelten und warum das Thema in jede Fahrerunterweisung gehört.</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>Blitzer mit dem Firmenwagen: Anhörungsbogen, Fahrerermittlung und wer das Bußgeld zahlt</title>
+    <link>https://apptivegrid.github.io/apptivefleet-webseite-staging/post/blitzer-firmenwagen-anhoerungsbogen-bussgeld/</link>
+    <guid isPermaLink="true">https://apptivegrid.github.io/apptivefleet-webseite-staging/post/blitzer-firmenwagen-anhoerungsbogen-bussgeld/</guid>
+    <description>Anhörungsbogen für den Firmenwagen erhalten? Was der Betrieb tun sollte, wann Halterkosten oder eine Fahrtenbuchauflage drohen und wer das Bußgeld zahlt.</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>GPS-Fahrtenbuch und Betriebsrat: Was Sie bei Datenschutz und Mitbestimmung beachten müssen</title>
+    <link>https://apptivegrid.github.io/apptivefleet-webseite-staging/post/gps-fahrtenbuch-betriebsrat-datenschutz/</link>
+    <guid isPermaLink="true">https://apptivegrid.github.io/apptivefleet-webseite-staging/post/gps-fahrtenbuch-betriebsrat-datenschutz/</guid>
+    <description>Ein elektronisches Fahrtenbuch verarbeitet Positionsdaten. Was DSGVO und § 87 BetrVG verlangen und was Sie vor der Einführung regeln sollten.</description>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>Fahrerunterweisung für Leiharbeiter und Aushilfen: Wer unterweisen muss und wie Sie es nachweisen</title>
+    <link>https://apptivegrid.github.io/apptivefleet-webseite-staging/post/fahrerunterweisung-leiharbeiter-aushilfen/</link>
+    <guid isPermaLink="true">https://apptivegrid.github.io/apptivefleet-webseite-staging/post/fahrerunterweisung-leiharbeiter-aushilfen/</guid>
+    <description>Fahrerunterweisung für Leiharbeiter und Aushilfen: Warum die Pflicht beim Einsatzbetrieb liegt, was vor der ersten Fahrt nötig ist und wie Sie es nachweisen.</description>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>Privatnutzung des Firmenwagens verboten: So weisen Sie das Verbot nach</title>
+    <link>https://apptivegrid.github.io/apptivefleet-webseite-staging/post/privatnutzung-firmenwagen-verboten-nachweis/</link>
+    <guid isPermaLink="true">https://apptivegrid.github.io/apptivefleet-webseite-staging/post/privatnutzung-firmenwagen-verboten-nachweis/</guid>
+    <description>Wann ein Privatnutzungsverbot vor der 1-Prozent-Regelung schützt, was BFH und Finanzverwaltung verlangen und wie Sie das Verbot belegen.</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>HU-Fristen Fuhrpark: Intervalle, Tabelle und Bußgeld</title>
+    <link>https://apptivegrid.github.io/apptivefleet-webseite-staging/post/hu-frist-fuhrpark-intervalle-bussgeld/</link>
+    <guid isPermaLink="true">https://apptivegrid.github.io/apptivefleet-webseite-staging/post/hu-frist-fuhrpark-intervalle-bussgeld/</guid>
+    <description>HU-Fristen für Pkw, Transporter, Lkw und Anhänger: Intervalle und Tabelle, Bußgeld bei Überziehung sowie Tipps, Fristen im Fuhrpark im Blick zu behalten.</description>
+    <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>Abfahrtskontrolle Checkliste: Fahrzeugkontrolle im Fuhrpark</title>
+    <link>https://apptivegrid.github.io/apptivefleet-webseite-staging/post/abfahrtskontrolle-checkliste/</link>
+    <guid isPermaLink="true">https://apptivegrid.github.io/apptivefleet-webseite-staging/post/abfahrtskontrolle-checkliste/</guid>
+    <description>Checkliste Fahrzeugkontrolle Fuhrpark: Was Fahrer vor Fahrtantritt prüfen, wie Abfahrtskontrolle dokumentiert wird und was bei Mängeln zu tun ist.</description>
+    <pubDate>Wed, 14 Oct 2026 00:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>Fahrerunterweisung im Fuhrpark: Pflicht &amp; Intervall | ApptiveFleet</title>
+    <link>https://apptivegrid.github.io/apptivefleet-webseite-staging/post/uvv-fahrerunterweisung-pflicht-intervall-nachweis/</link>
+    <guid isPermaLink="true">https://apptivegrid.github.io/apptivefleet-webseite-staging/post/uvv-fahrerunterweisung-pflicht-intervall-nachweis/</guid>
+    <description>Fahrerunterweisung im Fuhrpark: Ersteinweisung Dienstwagen, Intervall, Nachweis. Wer muss unterwiesen werden, wie oft und was ist zu dokumentieren?</description>
+    <pubDate>Thu, 24 Sep 2026 00:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>Digitale Führerscheinkontrolle: Rechtliche Pflicht und praktischer Nutzen für kleine und mittlere Flotten</title>
+    <link>https://apptivegrid.github.io/apptivefleet-webseite-staging/post/digitale-fuehrerscheinkontrolle-fuhrparkmanager-rechtssicher-effizient/</link>
+    <guid isPermaLink="true">https://apptivegrid.github.io/apptivefleet-webseite-staging/post/digitale-fuehrerscheinkontrolle-fuhrparkmanager-rechtssicher-effizient/</guid>
+    <description>Digitale Führerscheinkontrolle macht Fuhrparks rechtssicher, spart Zeit und reduziert Verwaltungsaufwand - besonders für kleine und mittlere Flotten ein entscheidender Vorteil.</description>
+    <pubDate>Tue, 16 Sep 2025 00:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>Fuhrparkmanagement leicht gemacht mit ApptiveFleet</title>
+    <link>https://apptivegrid.github.io/apptivefleet-webseite-staging/post/fuhrparkmanagement-flottenverwaltungs-software-apptivefleet/</link>
+    <guid isPermaLink="true">https://apptivegrid.github.io/apptivefleet-webseite-staging/post/fuhrparkmanagement-flottenverwaltungs-software-apptivefleet/</guid>
+    <description>Fuhrparkmanagement digitalisiert: Kosten senken, Fahrzeuge orten, Termine einhalten und Rechtssicherheit gewinnen - warum ApptiveFleet Fuhrparkleiter spürbar entlastet.</description>
+    <pubDate>Mon, 15 Sep 2025 00:00:00 GMT</pubDate>
+  </item>
+  </channel>
+</rss>
